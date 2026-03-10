@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local DB
+*.db
+
+# Frontend deps/build
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+.venv/
+.venv312/

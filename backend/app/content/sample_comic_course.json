@@ -1,0 +1,95 @@
+{
+  "title": "Prompt Engineering Comic Course",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Chapter 1",
+      "subtitle": "Prompt Basics: Ask Better, Get Better",
+      "summary": "Understand how ChatGPT interprets your instructions. Learn the four building blocks of a high-quality prompt: role, objective, context and format.",
+      "tags": ["Beginner", "Core", "Prompting"],
+      "duration": "6 minutes",
+      "audio": true,
+      "cover": "cover-one",
+      "bubbles": [
+        {
+          "heading": "Scene: Support Team Chaos",
+          "narration": "A startup support team spends hours rewriting replies. The manager asks for AI help, but results are inconsistent.",
+          "prompt": "Write a customer reply.",
+          "tip": "Vague prompts create vague output because the model must guess intent."
+        },
+        {
+          "heading": "Introduce the Prompt Formula",
+          "narration": "Mentor introduces a reliable structure: Role + Task + Context + Output Format + Constraints.",
+          "prompt": "You are a SaaS support specialist. Draft a polite email reply for a delayed refund. Keep it under 120 words and end with next steps.",
+          "tip": "Specific structure improves reliability and reduces random tone shifts."
+        },
+        {
+          "heading": "Result Comparison",
+          "narration": "The team compares both outputs and notices stronger clarity, tone consistency and actionable detail in the structured version.",
+          "prompt": "Compare both versions in 3 bullet points.",
+          "tip": "Prompt quality directly impacts business-ready output quality."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Chapter 2",
+      "subtitle": "Prompt Patterns for Work",
+      "summary": "Apply reusable prompt patterns for common business scenarios: summarization, ideation, rewriting and stakeholder communication.",
+      "tags": ["Workflow", "Templates", "Business"],
+      "duration": "7 minutes",
+      "audio": true,
+      "cover": "cover-two",
+      "bubbles": [
+        {
+          "heading": "Summarize Like an Analyst",
+          "narration": "A 5-page meeting transcript is compressed into a crisp executive brief using audience-first prompting.",
+          "prompt": "Summarize this transcript for a CFO: risks, opportunities, and 3 decisions needed this week.",
+          "tip": "Name your audience to control relevance and vocabulary."
+        },
+        {
+          "heading": "Rewrite for Different Audiences",
+          "narration": "One technical explanation gets rewritten for engineers, sales reps and customers in seconds.",
+          "prompt": "Rewrite this for a non-technical customer in plain language with one analogy.",
+          "tip": "Audience adaptation is one of the highest-ROI prompt skills."
+        },
+        {
+          "heading": "Create a Reusable Prompt Library",
+          "narration": "Teams save proven prompts in shared docs so quality improves across everyone, not just power users.",
+          "prompt": "Create a reusable template with placeholders for role, task and constraints.",
+          "tip": "Template libraries turn prompting into a repeatable team process."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Chapter 3",
+      "subtitle": "Evaluate and Improve Outputs",
+      "summary": "Learn a practical review loop: check accuracy, tone, completeness and business fit before using AI output in production workflows.",
+      "tags": ["Evaluation", "Quality", "Production"],
+      "duration": "8 minutes",
+      "audio": false,
+      "cover": "cover-three",
+      "bubbles": [
+        {
+          "heading": "The First Draft Is Not Final",
+          "narration": "A generated campaign brief looks polished but misses product constraints and compliance language.",
+          "prompt": "Audit this output against factual accuracy and missing constraints.",
+          "tip": "Always evaluate before publish; fluency can hide factual gaps."
+        },
+        {
+          "heading": "Ask for Self-Critique",
+          "narration": "The model is asked to critique its own response and suggest fixes, revealing weak points quickly.",
+          "prompt": "List 5 weaknesses in your previous answer and rewrite it with corrections.",
+          "tip": "Self-critique prompts surface issues faster than manual review alone."
+        },
+        {
+          "heading": "Publish-Ready Workflow",
+          "narration": "Final output is approved only after checklist validation: objective met, tone fit, facts verified, format compliant.",
+          "prompt": "Return final version plus a QA checklist confirming all constraints are met.",
+          "tip": "Evaluation loops are what separate AI experiments from production value."
+        }
+      ]
+    }
+  ]
+}
